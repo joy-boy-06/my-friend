@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#c9a7eb" />
+  <meta name="description" content="A little surprise for Devi 💜 — your Carrom game is waiting!" />
+  <title>For Devi 💜 · A Carrom Surprise</title>
+  <link rel="icon" href="assets/carrom-icon.png" />
+  <link rel="apple-touch-icon" href="assets/carrom-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Quicksand:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- reusable cute carrom board illustration -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="boardCoins" viewBox="0 0 200 200">
+      <rect x="6" y="6" width="188" height="188" rx="22" fill="#f3d9ae"/>
+      <rect x="6" y="6" width="188" height="188" rx="22" fill="none" stroke="#a9744f" stroke-width="5"/>
+      <circle cx="28" cy="28" r="12" fill="#3c2a20"/><circle cx="172" cy="28" r="12" fill="#3c2a20"/>
+      <circle cx="28" cy="172" r="12" fill="#3c2a20"/><circle cx="172" cy="172" r="12" fill="#3c2a20"/>
+      <circle cx="100" cy="100" r="34" fill="none" stroke="#c24b7e" stroke-width="3"/>
+      <circle cx="100" cy="100" r="10" fill="#e63950"/>
+      <circle cx="84" cy="90" r="9" fill="#33231c"/><circle cx="116" cy="90" r="9" fill="#fff7ea" stroke="#d9b98a"/>
+      <circle cx="84" cy="112" r="9" fill="#fff7ea" stroke="#d9b98a"/><circle cx="116" cy="112" r="9" fill="#33231c"/>
+      <circle cx="100" cy="78" r="9" fill="#fff7ea" stroke="#d9b98a"/><circle cx="100" cy="122" r="9" fill="#33231c"/>
+      <circle cx="78" cy="100" r="9" fill="#33231c"/><circle cx="122" cy="100" r="9" fill="#fff7ea" stroke="#d9b98a"/>
+      <circle cx="100" cy="160" r="11" fill="#ffe9f2" stroke="#e88baa" stroke-width="3"/>
+      <circle cx="100" cy="160" r="5" fill="none" stroke="#e88baa" stroke-width="2"/>
+    </symbol>
+    <symbol id="heartShape" viewBox="0 0 32 28">
+      <path d="M16 28C3 18 0 11 0 7 0 2 4 0 8 0c3 0 6 2 8 5 2-3 5-5 8-5 4 0 8 2 8 7 0 4-3 11-16 21z"/>
+    </symbol>
+  </svg>
+
+  <!-- ambient background -->
+  <div class="bg-orbs" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span></div>
+  <div class="floaties" aria-hidden="true">
+    <span class="floaty f1">💜</span><span class="floaty f2">✨</span><span class="floaty f3">💗</span>
+    <span class="floaty f4">⭐</span><span class="floaty f5">💖</span><span class="floaty f6">🎲</span>
+  </div>
+  <div id="fxLayer" aria-hidden="true"></div>
+
+  <main class="wrap">
+
+    <!-- ================= 1 · WELCOME ================= -->
+    <section id="welcome" class="screen screen-welcome is-active" aria-label="Welcome">
+      <p class="badge pop-in d1">💌 a surprise made just for you</p>
+
+      <div class="board-stage pop-in d2" id="heroBoard" role="img" aria-label="A cute carrom board">
+        <svg class="board-svg" viewBox="0 0 200 200"><use href="#boardCoins"/></svg>
+        <span class="spark s1">✦</span><span class="spark s2">✦</span><span class="spark s3">✦</span>
+        <span class="coin-float c1"></span><span class="coin-float c2"></span>
+      </div>
+
+      <h1 class="title pop-in d3">Hi Devi, how are you? 😊</h1>
+      <p class="subtitle pop-in d4">I have a little surprise for you!<br/>Ready to play some Carrom?</p>
+
+      <button type="button" class="btn btn-gift pop-in d5" id="giftBtn">
+        <span>Click here, Devi! 🎁</span>
+      </button>
+      <p class="tiny pop-in d6">tap anywhere for a little magic ✨</p>
+    </section>
+
+    <!-- ================= 2 · DOWNLOAD ================= -->
+    <section id="downloadSection" class="screen screen-download" aria-label="Your Carrom surprise" hidden>
+      <p class="badge">🎉 surprise unlocked!</p>
+      <h2 class="headline">Yay! Your surprise is here! 🎉</h2>
+      <p class="lead">Let&rsquo;s play some Carrom together!</p>
+
+      <article class="game-card" aria-label="Carrom Disc Pool game">
+        <span class="card-glow" aria-hidden="true"></span>
+        <img class="game-icon" src="assets/carrom-icon.png" alt="Carrom Disc Pool app icon" width="192" height="192" />
+        <h3 class="game-name">Carrom Disc Pool</h3>
+        <p class="game-tag">Flick the striker, pocket the coins, and beat me fair &amp; square 😄<br/>
+          <span class="hand-note">our next Carrom match starts here…</span></p>
+        <ul class="meta">
+          <li><strong>Version</strong> 19.8.0</li>
+          <li><strong>Size</strong> 209.3 MB</li>
+          <li><strong>Platform</strong> Android · APK</li>
+        </ul>
+
+        <a class="btn btn-download" id="downloadBtn" href="https://github.com/joy-boy-06/my-friend/releases/download/carrom-19.8.0/Carrom-Disc-Pool.apk" download="Carrom-Disc-Pool.apk">
+          DOWNLOAD CARROM APK <span aria-hidden="true">↓</span>
+        </a>
+        <p class="dl-note">Direct download of the real APK — no Play Store detour 💜</p>
+      </article>
+
+      <!-- download-started status (honest: we only know it started) -->
+      <div class="status-card" id="dlStatus" role="status" aria-live="polite" hidden>
+        <p class="status-title">Yay! Carrom is on its way! 🎉</p>
+        <p class="status-text">Your download has started — once it&rsquo;s downloaded, install it and let&rsquo;s play together!</p>
+        <p class="status-tip">💡 When the file finishes downloading, tap it to install. Android may ask you to allow installs from your browser — that&rsquo;s completely normal.</p>
+      </div>
+    </section>
+
+    <!-- ================= 3 · AFTER DOWNLOAD ================= -->
+    <section id="afterSection" class="screen screen-after" aria-label="Let's play" hidden>
+      <div class="mini-board" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><use href="#boardCoins"/></svg>
+        <span class="shot-striker"></span>
+      </div>
+      <h2 class="headline">Now, shall we play Carrom together? 🎯</h2>
+      <p class="lead">Download the game, install it, and get ready for our Carrom match!</p>
+
+      <div class="final-card">
+        <p class="hand-note big">Devi, your move! 💜</p>
+        <p>Install the game, open it up, and challenge me — I&rsquo;ll be waiting at the board. No pressure… just bring your best flick 😄</p>
+        <button type="button" class="heart-btn" id="finalHeart" aria-label="Send Devi some love">
+          <svg viewBox="0 0 32 28"><use href="#heartShape"/></svg>
+        </button>
+        <p class="tiny" id="heartMsg" aria-live="polite">tap the heart, Devi 💗</p>
+      </div>
+
+      <button type="button" class="btn btn-ghost" id="againBtn">↺ &nbsp;replay the surprise</button>
+    </section>
+
+    <footer class="end-mark" id="endMark" hidden>Made with <svg viewBox="0 0 32 28" aria-hidden="true"><use href="#heartShape"/></svg> only for Devi · D-E-V-I 💜</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
